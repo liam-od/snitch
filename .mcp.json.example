@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "snitch": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/liam-od/snitch", "snitch"],
+      "env": { "SNITCH_SCHEMA_ROOT": "/abs/path/to/YOUR_PROJECT/schemas" }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.mcp.json
+.claude/
+dist/
+*.egg-info/
